@@ -8,5 +8,5 @@
 - [ ] Mark: Populate GitHub Wiki pages (Status, Notes, Action Items)
 
 ## Completed
-- [x] Core Team Kickoff Meeting (March 27, 2025)
+- [x] Core Team Kickoff Meeting (March 14, 2025)
 - [x] Set GitHub structure and local Git config (name, SSH key)
