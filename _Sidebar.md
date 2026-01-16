@@ -1,4 +1,3 @@
-[Home](Home.md)
+[[Home]]
 
-[Team Meetings](Team-Meetings.md)
-
+[[Team Meetings]]
