@@ -17,7 +17,7 @@ We aim to build a platform where researchers can simulate, test, and share secur
 
 ## 📂 Core Wiki Sections
 
-- [Meeting Notes](https://github.com/OWASP/www-project-hactu8/wiki/Team-Meetings)  
+- [Team Meetings](https://github.com/OWASP/www-project-hactu8/wiki/Team-Meetings)  
   Ongoing documentation of core team sessions, decisions, and planning.
 
 - [Project Status](https://github.com/OWASP/www-project-hactu8/wiki/Project-Status)  
