@@ -1,5 +1,7 @@
 # HACTU8 – Core Team Meeting Notes
 
+[[HACTU8 Executive Summary]]
+
 [[2026-01-30-Core]]
 
 [[2026-01-23-Core]]
@@ -9,3 +11,8 @@
 [[2026-03-02-Core]]
 
 [[2026-03-09-Core]]
+
+[[2026-03-23-Core]]
+
+[[2026-03-30-Core]]
+
