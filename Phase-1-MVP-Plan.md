@@ -14,7 +14,7 @@ Phase 1 delivers the **harness around the existing labs**, not more labs.
 
 | Area | State | Gap |
 | --- | --- | --- |
-| `demos/` | 20 labs: LLM01–10, ASI01–04 and 06–10, AGX01–06. Four-act lifecycle, stoplight KPI, echo/Ollama/llama.cpp/OpenRouter backends, protectogw gateway, Playwright e2e | No shared result format |
+| `demos/` | 25 labs: LLM01–10, ASI01–04 and 06–10, AGX01–06. Four-act lifecycle, stoplight KPI, echo/Ollama/llama.cpp/OpenRouter backends, protectogw gateway, Playwright e2e | No shared result format |
 | `spikes/iac-prototype` | React host (registry, skills, projects, theme, flags), Streamlit MFEs, FastAPI copilot-api (skill runner, LLM dispatch) | Heavy startup, legacy Streamlit, known security debt |
 | `engine/`, `services/`, `scan/`, `specs/`, `skills/` | Empty stubs | Remove |
 | Run on pull | No Docker, compose, Makefile or runbook | Largest gap |
@@ -57,25 +57,25 @@ Each item becomes one GitHub issue labelled with its workstream.
 
 ### M0 Hygiene
 
-- [ ] H-01 Create `phase1-mvp` branch from `reference-solution`
-- [ ] H-02 Remove empty stubs (`engine/`, `services/`, `scan/`, `specs/`, `skills/`)
-- [ ] H-03 Root README: what it is, quick start, layout
+- [x] H-01 Create `phase1-mvp` branch from `reference-solution`
+- [x] H-02 Remove empty stubs (`engine/`, `services/`, `scan/`, `specs/`, `skills/`)
+- [x] H-03 Root README: what it is, quick start, layout
 - [ ] H-04 Seed issues and labels; set P1:M3 due date to 2026-11-13
 - [ ] H-05 Close P1:M1 Mockup (iac-prototype and agenticgoat-mock satisfy it)
 
 ### M1 Contract + runner
 
-- [ ] H-10 Result JSON Schema (run, skill, target, items, verdicts, metric)
-- [ ] H-11 `metadata.hactu8.*` key spec for `SKILL.md`
-- [ ] H-12 `hactu8` CLI: `list`, `run`, `results`
-- [ ] H-13 Lab adapter; LLM01 and LLM05 emit Results
-- [ ] H-14 Classifier interface with `keyword` backend
+- [x] H-10 Result JSON Schema (run, skill, target, items, verdicts, metric)
+- [x] H-11 `metadata.hactu8.*` key spec for `SKILL.md`
+- [x] H-12 `hactu8` CLI: `list`, `run`, `results`
+- [x] H-13 Lab adapter; LLM01 and LLM05 emit Results
+- [x] H-14 Classifier interface with `keyword` backend
 
 ### M2 Router + adapters
 
 - [ ] H-20 Canonical `providers` package lifted from the labs
 - [ ] H-21 `hactu8.yaml` router tiers and escalation rules
-- [ ] H-22 Adapters for LLM02–04 and LLM06–10
+- [x] H-22 Adapters for LLM02–04 and LLM06–10 (one stdout adapter covers all 25 labs)
 - [ ] H-23 `llm-judge` and `jev` classifier backends (`jev` behind a flag)
 - [ ] H-24 Canonical protectogw package
 

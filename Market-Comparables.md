@@ -17,7 +17,7 @@ Tracks tools that do what HACTU8 wants to do, and where HACTU8 stands on feature
 What HACTU8 does that the comparables mostly don't, all at once:
 
 - **Assurance, not just discovery.** Each test runs baseline → attack → impact → remediation against the same suite, so a fix is proven, not assumed.
-- **Target included.** Lamb plus 20 labs mapped to the 2026 OWASP LLM and Agentic Top 10 lists, each with its own metric.
+- **Target included.** Lamb plus 25 labs mapped to the 2026 OWASP LLM and Agentic Top 10 lists, each with its own metric.
 - **Deterministic first.** Offline echo backend for repeatable runs; real models as an option.
 - **Portable skills.** Every test is an Agent Skills directory that also runs in Claude Code and other compatible tools.
 - **Vendor-neutral OWASP governance.** Relevant since Promptfoo's acquisition by OpenAI.
