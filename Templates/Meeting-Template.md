@@ -11,9 +11,10 @@
 
 1. Action items review
 2. Member status reports
-3. Tech discussion / open questions
-4. OWASP updates
-5. Next steps
+3. Market comparables review ([Market Comparables](https://github.com/OWASP/www-project-hactu8/wiki/Market-Comparables))
+4. Tech discussion / open questions
+5. OWASP updates
+6. Next steps
 
 ---
 

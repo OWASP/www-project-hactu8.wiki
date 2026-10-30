@@ -7,6 +7,7 @@ We aim to build a platform where researchers can simulate, test, and share secur
 ---
 
 ## 🔍 Project Focus Areas
+
 - Security testing of LLM applications and APIs
 - Prompt injection, RAG injection, and model misuse analysis
 - IoT and robotics attack surfaces and countermeasures
@@ -31,14 +32,18 @@ We aim to build a platform where researchers can simulate, test, and share secur
 ## 🚧 Project Roadmap (In Progress)
 
 | Phase | Description | Status |
-|-------|-------------|--------|
+| ------- | ------------- | -------- |
 | Phase 1 | Core team research & POC development | 🔄 Active |
 | Phase 2 | Expand to internal contributors & multiple attack types | ⏳ Planned |
 | Phase 3 | Open to global community & platform release | ⏳ Planned |
 
+Current plan: [Phase 1 MVP Plan](https://github.com/OWASP/www-project-hactu8/wiki/Phase-1-MVP-Plan)
+· [Roadmap](https://github.com/OWASP/www-project-hactu8/wiki/Roadmap)
+
 ---
 
 ## 📌 Quick Links
+
 - [HACTU8 on OWASP.org](https://owasp.org/www-project-hactu8/)
 - [GitHub Repository](https://github.com/OWASP/www-project-hactu8)
 - [README](https://github.com/OWASP/www-project-hactu8/blob/main/README.md)
@@ -46,4 +51,5 @@ We aim to build a platform where researchers can simulate, test, and share secur
 ---
 
 ## 🤝 Get Involved
+
 We're in early-stage research mode, but we welcome interest and contributions from the community. Reach out via OWASP or GitHub Issues to collaborate or follow along.
