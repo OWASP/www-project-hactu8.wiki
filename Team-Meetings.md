@@ -2,6 +2,8 @@
 
 [[HACTU8 Executive Summary]]
 
+[[2026-11-13-Core]]
+
 [[2026-10-02-Core]]
 
 [[2026-09-03-Core]]

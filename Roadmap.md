@@ -1,19 +1,19 @@
 # Roadmap
 
-Updated: 2026-10-30 · Related: [[Phase 1 MVP Plan|Phase-1-MVP-Plan]] · [[Decision Log|Decision-Log]]
+Updated: 2026-11-12 · Related: [[Phase 1 MVP Plan|Phase-1-MVP-Plan]] · [[Decision Log|Decision-Log]]
 
 ## Phases
 
 | Phase | Focus | Target | Status |
 | --- | --- | --- | --- |
-| 1 | Core harness MVP: skill contract, runner, Lamb, reports, run on pull | 2026-11-13 demo | Active |
-| 1 closeout | Retrospective; review every item below | 2026-11-20 | Planned |
+| 1 | Core harness MVP: skill contract, runner, Lamb, reports, run on pull | 2026-12-11 demo | Active |
+| 1 closeout | Retrospective; review every item below | 2026-12-18 | Planned |
 | 2 | Contributors: more labs, skill factory, catalog, agents | Q1 2027 | Planned |
 | 3 | Community release: multi-user, white-label, discovery, IoT/robotics | Q2 2027 + | Planned |
 
 ## Held for review
 
-Cut from the MVP to protect the 11/13 date. Each item is reviewed at the Phase 1 closeout retrospective (milestone **P1:Phase Closeout**) and gets one decision: **Keep**, **Merge**, **Defer** or **Drop**.
+Cut from the MVP to protect the demo date. Each item is reviewed at the Phase 1 closeout retrospective (milestone **P1:Phase Closeout**) and gets one decision: **Keep**, **Merge**, **Defer** or **Drop**.
 
 | # | Item | Current state | Why cut | Reconsider when | Proposed | Review |
 | --- | --- | --- | --- | --- | --- | --- |

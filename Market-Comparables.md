@@ -42,7 +42,7 @@ Reference catalogs (not competitors): OWASP GenAI [Red Teaming Solutions Landsca
 
 ## Parity matrix
 
-Yes · Partial · No · ? unverified · MVP = HACTU8 MVP target (11/13)
+Yes · Partial · No · ? unverified · MVP = HACTU8 MVP target (12/11)
 
 | Capability | HACTU8 now | HACTU8 MVP | garak | PyRIT | Promptfoo | DeepTeam | Giskard | MCP-Scan | MCPGoat | DVAA |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -75,7 +75,7 @@ Yes · Partial · No · ? unverified · MVP = HACTU8 MVP target (11/13)
 | S1 | garak, PyRIT and Promptfoo cover attack breadth well | Roadmap O6: adapter skills that run them and normalize to HACTU8 Result JSON |
 | S2 | MCPGoat and DVAA overlap with Lamb | Lamb stays narrow: one-to-one with the OWASP 2026 lists plus metrics; contact maintainers about interop |
 | S3 | 0din AI Scanner puts a UI around garak | Watch for console and report features; confirms demand for the IAC console |
-| S4 | No comparable proves remediation with the same suite | Lead the 11/13 demo with Act 4 |
+| S4 | No comparable proves remediation with the same suite | Lead the 12/11 demo with Act 4 |
 | S5 | OWASP runs a Red Teaming Solutions Landscape | Roadmap O7: submit HACTU8 after the MVP |
 
 [garak]: https://github.com/NVIDIA/garak
