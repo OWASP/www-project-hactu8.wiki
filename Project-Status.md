@@ -1,6 +1,6 @@
 # HACTU8 – Project Status
 
-Updated: 2026-11-21
+Updated: 2026-11-23
 
 ## Current phase: Phase 1 – Core harness MVP
 
@@ -40,8 +40,8 @@ Demo target: **Fri 2026-12-11**. Plan: [[Phase 1 MVP Plan|Phase-1-MVP-Plan]].
 
 ## Built so far
 
-- 29 labs: LLM01–10 (2026 numbering), ASI01–10 and nine gateway labs (AGX01–09). Each runs four acts (baseline, attack, impact, remediation) against HACTU8 Lamb on loopback.
-- Every lab passes on the deterministic `echo` backend; 190 core tests pass.
-- ProtectoGW bench: 99% coverage of its tuned set, 53% (16 of 30) of an independent held-out set, 0 false positives. A screen is one layer, never the boundary.
+- 49 labs: LLM01–10 (2026 numbering), ASI01–10, nine gateway labs (AGX01–09) and twenty extended labs (HX01–20). Every attack technique in the HACTU8 catalog has at least one lab. Each runs four acts (baseline, attack, impact, remediation) against HACTU8 Lamb on loopback.
+- Every lab passes on the deterministic `echo` backend; 225 core tests pass.
+- ProtectoGW bench: 95% coverage of its tuned set (10 recorded attacks it misses are counted), 53% (16 of 30) of an independent held-out set, 0 false positives. A screen is one layer, never the boundary.
 - Payloads are benign-effect: realistic wording, but the only effect is a fictional canary or a simulated loopback action.
 - Console in `spikes/iac-prototype`: Learn, Run, Results, Reports, Registry, Settings.
